@@ -1,0 +1,23 @@
+/*
+ *Name: Stuart O'Connor
+ *UnityID: csoconno
+ *Date: 02-09-2024
+ *Assignment: Independent Assignment 4
+ *Description: Independent Assignment 4: Personal Website
+ */
+ 
+body {
+    background-color: #c2c5cc;
+}
+
+.table-border {
+    border: 1px solid #FFFFFF;
+}
+
+#photo-options {
+    border-style: outset;
+	border-color: green;
+	border-width: 2px;
+	max-height: 250px;
+	max-width: 200px;
+}
